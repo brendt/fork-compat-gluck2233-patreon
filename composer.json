@@ -29,7 +29,6 @@
     "require": {
         "php": ">=8.0.0",
         "paragonie/hidden-string": "^1",
-        "paragonie/sodium_compat": "^1",
         "ext-curl": "*",
         "ext-json": "*"
     },
